@@ -1,0 +1,1 @@
+Edita README.md en VS Code. Conserva la carpeta assets junto al README. Para publicar, usa un repositorio público marpehc/marpehc y sube README.md y assets. No subas código de repositorios privados. Los iconos proceden de Skill Icons, Simple Icons y Devicon; conserva sus atribuciones y licencias originales.
