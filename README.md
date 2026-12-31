@@ -31,9 +31,20 @@
 
 <div class="project-top"><h2>DeepForge&nbsp;&nbsp;<span class="status project-state"><img alt="Active" height="12" src="assets/active.svg" title="Active" width="12"/> Active</span></h2></div>
 
-<img alt="Project photo" src="assets\proyects\DeepForge\DeepForgeV0_7.png"/>
+<p><strong>Alpha v0.12</strong> · 2D mining & exploration game · Spanish</p>
 
-<p>This is a preview for a game that i´m developing. It´s main language is Spanish. It is only a prototype.</p>
+<img alt="DeepForge — surface village with the blacksmith, merchant and inventory" src="assets/proyects/DeepForge/DeepForge-Village.jpg" width="100%"/>
+
+<p>DeepForge is a browser-based sandbox game set in a procedurally generated underground world. Explore caves, extract minerals, trade resources in the village, craft equipment and build your own routes through the mine. As you progress, unlock advanced machinery, discover underground wildlife and restore abandoned expedition stations.</p>
+
+<p><strong>Technologies:</strong> Phaser 3, TypeScript, Vite · Local save system</p>
+
+<p align="center">
+  <img alt="Underground mining, dynamic lighting and mineral deposits" src="assets/proyects/DeepForge/DeepForge-Mining.jpg" width="49%"/>
+  <img alt="Expedition station restoration and progression system" src="assets/proyects/DeepForge/DeepForge-Stations.jpg" width="49%"/>
+</p>
+
+<p><a href="https://deepforge-mineria.petiteforge128.chatgpt.site/">Private alpha preview</a> · In active development</p>
 
 <div class="project-top"><h2>MasterPC&nbsp;&nbsp;<span class="status project-state"><img alt="Active" height="12" src="assets/active.svg" title="Active" width="12"/> Active</span></h2></div>
 
