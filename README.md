@@ -15,6 +15,8 @@
 <img src="assets\proyects\Clickthebubbles\Menu.png">
 <img src = "assets\proyects\Clickthebubbles\Game.png">
 
+
+<b>¡Over 45000 lines of code and expanding it!</b>
 <p>A browser game built around reflexes, progression, boss encounters and online rankings.</p>
 
 - Real-time communication with Socket.IO
@@ -45,6 +47,27 @@
 </p>
 
 <p><a href="https://deepforge-mineria.petiteforge128.chatgpt.site/">Private alpha preview</a> · In active development</p>
+
+<div class="project-top"><h2><a href="assets/proyects/LegacyFiles/README.md">Legacy Files</a>&nbsp;&nbsp;<span class="status project-state"><img alt="Active" height="12" src="assets/active.svg" title="Active" width="12"/> Active</span></h2></div>
+
+<p><strong>v0.7.0</strong> · Windows file manager · Spanish interface · Private source</p>
+
+<p>I built Legacy Files to check backups and find documents by a phrase, even when I’ve forgotten the filename.</p>
+
+<img alt="Legacy Files comparing two folder trees with one missing file selected for copying" src="assets/proyects/LegacyFiles/folder-comparison.png" width="100%"/>
+
+<p>Open two folders in tabs, compare their contents byte by byte, and review the paths and total size before copying only the missing files. Each tab keeps its own filters and sort order.</p>
+
+<p align="center">
+  <img alt="Search results showing the matching paragraph in Word documents and the page number in a PDF" src="assets/proyects/LegacyFiles/document-search.png" width="49%"/>
+  <img alt="Built-in PDF viewer opened directly to the matching page" src="assets/proyects/LegacyFiles/pdf-viewer.png" width="49%"/>
+</p>
+
+<p>Search inside PDF, DOCX and plain text files, then jump to the matching page or passage. The app also finds duplicates, previews batch renames and downloads files from WebDAV servers.</p>
+
+<p><strong>Built with</strong> Python, Kivy, PDFium and Pillow · Packaged with PyInstaller</p>
+
+<p><a href="assets/proyects/LegacyFiles/README.md">View the project and all 15 screenshots →</a></p>
 
 <div class="project-top"><h2>MasterPC&nbsp;&nbsp;<span class="status project-state"><img alt="Active" height="12" src="assets/active.svg" title="Active" width="12"/> Active</span></h2></div>
 
