@@ -2,11 +2,26 @@
 
 # <img src="logo.png" width="34" alt=""/> Legacy Files
 
-**Windows x64 · Version 0.7.0 · Spanish interface · Active development**
+**Android · v0.7.0 in development · Spanish interface · Private source**
 
-Legacy Files is a desktop file manager I built in Python and Kivy. It brings folder comparison, document search and file previews into one window. The source code is private. The app is free for personal, non-commercial use.
+I’m building Legacy Files for Android. It uses Android’s Storage Access Framework so users can choose a folder through the system picker. The storage provider determines which actions are available, including creating, renaming and moving files.
 
-![Desktop view with two folder tabs, shortcuts and a file list](desktop.png)
+## Browsing on a phone
+
+The bottom bar puts files, favorites, recent items and storage within reach. Tabs preserve each folder’s filters and sort order.
+
+> All screenshots in this gallery come from the Windows test environment, including the compact layouts. Android device testing is pending. This preview does not include an APK.
+
+<p align="center">
+  <img src="compact.png" alt="Compact file browser with navigation at the bottom" width="35%"/>
+  <img src="filters.png" alt="Filters for file type, date and minimum size in the compact layout" width="35%"/>
+</p>
+
+## Development gallery
+
+I use Windows to test layouts and file operations. These examples show the prototype. Recursive comparison, PDF text search and batch renaming still need Android integration.
+
+![Wide test layout with two folder tabs, shortcuts and a file list](desktop.png)
 
 ## Check a backup before copying
 
@@ -50,28 +65,19 @@ Batch renaming previews every proposed filename and supports undo during the ses
   <img src="spreadsheet.png" alt="Weekly schedule displayed as a table in the CSV viewer" width="49%"/>
 </p>
 
-## Work in a narrow window
-
-When the window gets smaller, navigation moves to the bottom. Users can still filter files by type, modification date and minimum size.
-
-<p align="center">
-  <img src="compact.png" alt="Compact file browser with navigation at the bottom" width="35%"/>
-  <img src="filters.png" alt="Filters for file type, date and minimum size in the compact layout" width="35%"/>
-</p>
-
 ## Connect folders and control local history
 
-Legacy Files can browse Windows network shares, open locally synced folders and download files over HTTPS from a read-only WebDAV connection. Recent files and thumbnails can be turned off independently.
+The Windows test build can browse network shares, open locally synced folders and download files over HTTPS from a read-only WebDAV connection. Recent files and thumbnails can be turned off independently.
 
 <p align="center">
   <img src="network.png" alt="Connection options for WebDAV, Windows shares and synced folders" width="49%"/>
   <img src="privacy.png" alt="Privacy settings with recent files and thumbnails disabled" width="49%"/>
 </p>
 
-## Implementation
+## Android implementation
 
-- **Python and Kivy** handle navigation, tab state and the desktop interface. File operations run on a background worker so the interface stays responsive during scans.
-- **PDFium via pypdfium2** renders PDF pages and extracts text. **defusedxml** reads document XML, and **Pillow** generates image previews.
-- **PyInstaller** packages the application for Windows x64. Tests cover folder comparisons, clipboard conflicts and document search, along with interactive checks at desktop and compact window sizes.
+- **Python and Kivy** handle touch controls, folder tabs and navigation. File operations run on a background worker.
+- **Pyjnius** connects the app to Android’s folder picker, document providers, PDF renderer and share sheet.
+- **Buildozer** is configured for Android 7.0 and later on ARM devices. The app requests access to user-selected folders through the system picker.
 
 [← Back to the portfolio](../../../README.md)

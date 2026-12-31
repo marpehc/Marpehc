@@ -50,22 +50,18 @@
 
 <div class="project-top"><h2><a href="assets/proyects/LegacyFiles/README.md">Legacy Files</a>&nbsp;&nbsp;<span class="status project-state"><img alt="Active" height="12" src="assets/active.svg" title="Active" width="12"/> Active</span></h2></div>
 
-<p><strong>v0.7.0</strong> · Windows file manager · Spanish interface · Private source</p>
+<p><strong>Android file manager</strong> · v0.7.0 in development · Spanish interface · Private source</p>
 
-<p>I built Legacy Files to check backups and find documents by a phrase, even when I’ve forgotten the filename.</p>
-
-<img alt="Legacy Files comparing two folder trees with one missing file selected for copying" src="assets/proyects/LegacyFiles/folder-comparison.png" width="100%"/>
-
-<p>Open two folders in tabs, compare their contents byte by byte, and review the paths and total size before copying only the missing files. Each tab keeps its own filters and sort order.</p>
+<p>I’m building Legacy Files for Android to organize folders, search documents and preview files on a phone. Android’s system picker lets users choose which folders the app can access. Each tab keeps its own location, filters and sort order.</p>
 
 <p align="center">
-  <img alt="Search results showing the matching paragraph in Word documents and the page number in a PDF" src="assets/proyects/LegacyFiles/document-search.png" width="49%"/>
-  <img alt="Built-in PDF viewer opened directly to the matching page" src="assets/proyects/LegacyFiles/pdf-viewer.png" width="49%"/>
+  <img alt="Compact file browser with bottom navigation" src="assets/proyects/LegacyFiles/compact.png" width="36%"/>
+  <img alt="Touch controls for filtering files by type, date and size" src="assets/proyects/LegacyFiles/filters.png" width="36%"/>
 </p>
 
-<p>Search inside PDF, DOCX and plain text files, then jump to the matching page or passage. The app also finds duplicates, previews batch renames and downloads files from WebDAV servers.</p>
+<p><em>Development previews captured on Windows. I use Windows to test the interface while building the Android app.</em></p>
 
-<p><strong>Built with</strong> Python, Kivy, PDFium and Pillow · Packaged with PyInstaller</p>
+<p><strong>Android stack</strong> · Python, Kivy, Pyjnius, Storage Access Framework and Buildozer</p>
 
 <p><a href="assets/proyects/LegacyFiles/README.md">View the project and all 15 screenshots →</a></p>
 
