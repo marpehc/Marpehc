@@ -10,25 +10,18 @@
 
 <div class="project-top"><h2><a href="https://clickthebubbles.com/">Click the Bubbles</a>&nbsp;&nbsp;<span class="status project-state"><img alt="Active" height="12" src="assets/active.svg" title="Active" width="12"/> Active</span></h2></div>
 
-<p class="secondary">Private source</p>
+<p><strong>Browser game · Beta 2.28</strong> · Desktop and mobile · Private source</p>
 
-<img src="assets\proyects\Clickthebubbles\Menu.png">
-<img src = "assets\proyects\Clickthebubbles\Game.png">
+<p>I built a reflex game where every run is a race against a rising cortisol meter. Players can chase high scores, face bosses and unlock new worlds. Ten arcade modes offer shorter challenges, from precision runs to daily trials.</p>
 
+<p align="center">
+  <img src="assets/proyects/Clickthebubbles/Menu.png" alt="Click the Bubbles with the new arcade menu" width="49%"/>
+  <img src="assets/proyects/Clickthebubbles/Game.png" alt="Classic gameplay with special bubbles and the cortisol meter" width="49%"/>
+</p>
 
-<b>¡Over 45000 lines of code and expanding it!</b>
-<p>A browser game built around reflexes, progression, boss encounters and online rankings.</p>
+<p><strong>JavaScript · HTML Canvas · CSS · Socket.IO · Python · PostgreSQL</strong></p>
 
-- Real-time communication with Socket.IO
-- Python backend and PostgreSQL persistence
-- Player accounts, progression and online leaderboards
-- Custom administration tools in real time, internationalization and web analytics
-- A hole entire game.  
-
-<p class="secondary">Extended view of the game:</p>
-<a class="visit" href="https://clickthebubbles.com/">Project website ↗</a>
-
-
+<p><a href="https://clickthebubbles.com/">Play the game ↗</a> · <a href="assets/proyects/Clickthebubbles/README.md">Explore the project and screenshot gallery</a></p>
 
 
 <div class="project-top"><h2>DeepForge&nbsp;&nbsp;<span class="status project-state"><img alt="Active" height="12" src="assets/active.svg" title="Active" width="12"/> Active</span></h2></div>
